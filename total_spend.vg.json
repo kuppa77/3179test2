@@ -1,7 +1,7 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": "Tourism Expenditure by Category (2025)",
-  "width": 490,
+  "width": "container",
   "height": 270,
   "data": {
     "url": "spend_totals.csv"

@@ -1,7 +1,7 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": "Tourism Expenditure in Australia by Activity and Country",
-  "height": 3000,
+  
   "data": {"url": "country_exp.csv"},
   "transform": [
     {

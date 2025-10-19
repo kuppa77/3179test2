@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "title": "Tourism Metrics by State and Region (2025)",
+  "title": "Tourism Metrics by State Regions (2025)",
   "width": "container",
   "height": 400,
   "data": 

@@ -62,14 +62,14 @@ h4 {
 
 .text_box_spec {
   background-color:  #E8F4F5;
-  width: 40vw;
   padding: 15px 15px;
+  width: 30vw;
   font-family: 'Roboto', sans-serif;
   color: #37474F;
-  margin-right: 12px;
-  margin-left: 12px;
+  margin-left: 5vw;
   
 }
+
 
 .text_box_1 {
   background-color:  #E8F4F5;
@@ -142,9 +142,13 @@ h4 {
   width: 180vw;
 }
 
+#multi {
+  margin-left: 2vw;
+}
 
 #spend {
     margin-top: 30px;
+    width: 40vw;
     
 }
 
